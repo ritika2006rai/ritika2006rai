@@ -1,30 +1,42 @@
 
-<h1 align="center">Hi 👋, I'm Ritika Rai</h1>
+<h1 align="center">Ritika Rai</h1>
 
 <h3 align="center">
-Full Stack Developer | MERN Stack | AI/ML Enthusiast
+Full Stack Developer | MERN Stack | Python Developer
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1769F5&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;Python+Developer;DRDO+Trained;AI+and+ML+Enthusiast;Always+Learning+New+Technologies" />
+Computer Science Engineer in the Making | AI & ML Enthusiast | DRDO Trained
+</p>
+
+<p align="center">
+  <a href="https://github.com/ritika2006rai">
+    <img src="https://img.shields.io/badge/GitHub-ritika2006rai-181717?style=flat-square&logo=github" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ritika2006rai&label=Profile%20Views&color=2563EB&style=flat-square" />
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-2EA44F?style=flat-square" />
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 B.Tech Computer Science and Engineering | Batch 2027
-- 📚 CGPA: 8.5+
-- 💻 Full Stack Developer specializing in MERN Stack
-- 🔬 DRDO Trained in Formal Verification of Software
-- 🐍 Python Developer and Data Analysis Enthusiast
-- 🌱 Currently learning Artificial Intelligence and Machine Learning
-- 🚀 Passionate about building real-world web applications
-- 💼 Open to Internships and Full-Time Opportunities
+I am a Computer Science and Engineering undergraduate with a strong interest in full-stack development, software engineering, and artificial intelligence.
+
+I specialize in developing responsive, scalable, and user-centric web applications using the MERN stack. My experience in software verification, Python development, and data analysis has strengthened my technical, analytical, and problem-solving skills.
+
+I am passionate about transforming ideas into practical software solutions while continuously exploring emerging technologies and modern development practices.
+
+- **Education:** B.Tech in Computer Science and Engineering
+- **Graduation:** 2027
+- **Academic Performance:** 8.5+ CGPA
+- **Specialization:** Full Stack Web Development
+- **Research Interest:** Artificial Intelligence and Machine Learning
+- **Career Objective:** Software Developer / Full Stack Developer
 
 ---
 
-## 🛠️ Languages and Technologies
+## Technical Expertise
 
 ### Programming Languages
 
@@ -44,107 +56,191 @@ Full Stack Developer | MERN Stack | AI/ML Enthusiast
   <img src="https://skillicons.dev/icons?i=nodejs,express,django" />
 </p>
 
-### Databases
+### Database Management
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" />
 </p>
 
-### Developer Tools
+### Development Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 </p>
 
-### Data Science and Analytics
+### Data Analysis & Scientific Computing
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
 
----
+### Core Competencies
 
-## 💼 Internships and Training
-
-| Organization | Experience |
-|---|---|
-| DRDO - Scientific Analysis Group (SAG) | Formal Verification of Software |
-| Codec Technologies | Python Developer Internship |
-| Ulban Engineering Pvt. Ltd. | Data Analysis and Management Internship |
-| Simplilearn | Full Stack Java Development Course |
-
----
-
-## 🚀 Featured Projects
-
-### 🍔 TastyTown - Food Ordering Platform
-
-A full-stack MERN food ordering application with user authentication, food partner management, shopping cart, online payments and order tracking.
-
-**Technologies:** React, Node.js, Express.js, MongoDB, Tailwind CSS, JWT, Razorpay
-
-### 🤖 AI CareerPilot
-
-An AI-powered career guidance and job search platform project designed to support students and job seekers.
-
-**Project Focus:** Career Guidance, Resume Building, Job Search and AI Recommendations
-
-### 💰 Expense Tracker
-
-A Django-based web application for managing expenses and financial records.
-
-**Technologies:** Python, Django, HTML, CSS, Tailwind CSS
-
-### 🌐 Personal Portfolio Website
-
-A responsive developer portfolio showcasing my skills, projects, education and experience.
-
-**Technologies:** HTML, CSS, JavaScript
-
-### 📝 To-Do List Application
-
-A task management application for organizing daily activities.
-
-**Technologies:** HTML, CSS, JavaScript
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Database Management Systems
+- RESTful API Development
+- Authentication and Authorization
+- Responsive Web Development
+- Software Verification
+- Data Analysis and Visualization
 
 ---
 
-## 📊 GitHub Statistics
+## Professional Experience
+
+### Defence Research and Development Organisation (DRDO)
+
+**Scientific Analysis Group (SAG) — Technical Training**
+
+- Completed technical training in Formal Verification of Software.
+- Developed an understanding of software correctness and verification methodologies.
+- Explored mathematical approaches to software reliability and validation.
+
+### Codec Technologies
+
+**Python Developer Intern**
+
+- Worked on Python programming and application development.
+- Strengthened programming, debugging, and problem-solving skills.
+
+### Ulban Engineering Pvt. Ltd.
+
+**Data Analysis and Management Intern**
+
+- Gained practical exposure to data processing, management, and analysis.
+- Worked with data-oriented programming tools and analytical techniques.
+
+### Simplilearn
+
+**Full Stack Java Development Course**
+
+- Developed foundational knowledge of full-stack application development.
+
+---
+
+## Featured Projects
+
+### TastyTown | Full Stack Food Ordering Platform
+
+A full-stack food ordering application designed to connect customers and food partners through a responsive digital platform.
+
+**Key Functionalities**
+
+- Role-based authentication and authorization
+- Food catalog and category-based filtering
+- Shopping cart and checkout management
+- Razorpay payment integration
+- Order tracking and management
+- Food partner management
+
+**Technology Stack**
+
+`React.js` `Node.js` `Express.js` `MongoDB` `Tailwind CSS` `JWT` `Razorpay`
+
+---
+
+### AI CareerPilot | AI-Powered Career Guidance Platform
+
+A career-oriented application project designed to help students and job seekers explore career opportunities and professional development resources.
+
+**Project Focus**
+
+- Career guidance and exploration
+- Resume development
+- Job search assistance
+- AI-powered career recommendations
+
+**Domain:** Artificial Intelligence and Web Development
+
+---
+
+### Expense Tracker | Expense Management System
+
+A Django-based web application designed to simplify expense recording, categorization, and financial management.
+
+**Technology Stack**
+
+`Python` `Django` `HTML5` `CSS3` `Tailwind CSS`
+
+---
+
+### Personal Portfolio | Developer Portfolio Website
+
+A responsive portfolio website showcasing my technical expertise, academic background, professional experience, and software development projects.
+
+**Technology Stack**
+
+`HTML5` `CSS3` `JavaScript`
+
+---
+
+### To-Do List | Task Management Application
+
+A web-based task management application designed to improve productivity through organized task creation and management.
+
+**Technology Stack**
+
+`HTML5` `CSS3` `JavaScript`
+
+---
+
+## Education
+
+**Bachelor of Technology — Computer Science and Engineering**
+
+Ch. Devi Lal State Institute of Engineering and Technology  
+Panniwala Mota, Sirsa, Haryana
+
+**Academic Session:** 2023 – 2027  
+**CGPA:** 8.5+
+
+---
+
+## GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ritika2006rai&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritika2006rai&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ritika2006rai&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritika2006rai&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=ritika2006rai&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+## Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ritika2006rai&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ritika2006rai&theme=github-compact&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
 
-## 📈 Contribution Graph
-
-[![Ritika's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ritika2006rai&theme=tokyo-night&hide_border=true)](https://github.com/ritika2006rai)
-
----
-
-## 🌱 Currently Learning
+## Current Learning Focus
 
 - Advanced Full Stack Development
 - Artificial Intelligence and Machine Learning
 - Data Structures and Algorithms
+- Software Architecture and System Design
 - Cloud Computing
-- Software Verification
-- REST API Development
+- Scalable Backend Development
 
 ---
 
-## 🤝 Connect With Me
+## Professional Interests
+
+I am interested in collaborating on software development projects, exploring innovative technologies, contributing to open-source initiatives, and gaining practical industry experience.
+
+I am open to internship opportunities, entry-level software development roles, and technical collaborations.
+
+---
+
+## Connect With Me
 
 <p align="center">
   <a href="https://github.com/ritika2006rai">
@@ -154,22 +250,10 @@ A task management application for organizing daily activities.
 
 ---
 
-## 👀 Profile Views
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ritika2006rai&label=Profile%20Views&color=1769F5&style=for-the-badge" />
-</p>
-
----
-
-<h3 align="center">
-✨ Learn Continuously | Build Creatively | Grow Consistently ✨
-</h3>
-
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile! ⭐
+  <i>Committed to continuous learning, meaningful innovation, and building impactful software solutions.</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1769F5&height=100&section=footer" />
+  <b>Thank you for visiting my profile.</b>
 </p>
